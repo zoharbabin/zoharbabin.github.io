@@ -57,6 +57,14 @@ Featured:
   every finding traced to an exact page and quote. Runs on the Anthropic API,
   AWS Bedrock, Google Vertex AI or an Anthropic-compatible gateway. 10k+
   downloads (PyPI, Docker), 112 GitHub stars, 26 forks.
+- Onion Researcher MCP — https://zoharbabin.com/onion-researcher-mcp/
+  MCP server that lets an AI assistant search, read, verify and monitor public
+  .onion pages. Read-only, treats every page as hostile. Written in Rust, runs
+  only in Docker, reaches the network only through Tor (Arti). MIT.
+- Fen — https://fen.md/
+  Native Markdown editor for Mac, iPhone and iPad that turns folders of plain .md
+  files into a knowledge base you can search, link and ask, with cited sources.
+  Swift/SwiftUI, opt-in MCP server on Mac, no account, no telemetry. MIT.
 
 More:
 
@@ -76,8 +84,6 @@ More:
 - EDGAR Analytics — https://github.com/zoharbabin/edgar_analytics
   Python library to extract, analyze and forecast SEC EDGAR filings. 11k+ PyPI
   downloads.
-- Fen — https://fen.md/
-  Native Swift/SwiftUI Markdown editor for macOS and iOS. Local-first, no telemetry.
 
 Across all projects: 63,000+ downloads (PyPI, Docker, npm, GitHub releases),
 485+ GitHub stars across 48 public repos, 130+ tagged releases,
